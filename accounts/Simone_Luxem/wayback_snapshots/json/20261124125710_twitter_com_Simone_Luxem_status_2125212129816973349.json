@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "conversation_id": "2125008020375851507",
+    "created_at": "2026-11-24T12:57:10.000Z",
+    "display_text_range": [
+      30,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:57:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125212129816973349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1044191088901148673",
+          "start": 0,
+          "username": "investment_drug"
+        },
+        {
+          "end": 29,
+          "id": "1244167905656225792",
+          "start": 17,
+          "username": "shame_on_GU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125212129816973349",
+    "in_reply_to_user_id": "1044191088901148673",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125009150547812542",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@investment_drug @shame_on_GU 率土之滨莫非王臣，意思就是所有人都（可以）是中国人，别说黑人了，就算你长两个脑袋四条腿，就算你出生在日本，你也可以是中国人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2125008020375851507",
+        "created_at": "2026-11-24T12:57:10.000Z",
+        "display_text_range": [
+          30,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:57:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125212129816973349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1044191088901148673",
+              "start": 0,
+              "username": "investment_drug"
+            },
+            {
+              "end": 29,
+              "id": "1244167905656225792",
+              "start": 17,
+              "username": "shame_on_GU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125212129816973349",
+        "in_reply_to_user_id": "1044191088901148673",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125009150547812542",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@investment_drug @shame_on_GU 率土之滨莫非王臣，意思就是所有人都（可以）是中国人，别说黑人了，就算你长两个脑袋四条腿，就算你出生在日本，你也可以是中国人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1044191088901148673",
+        "conversation_id": "2125008020375851507",
+        "created_at": "2026-11-23T23:30:36.000Z",
+        "display_text_range": [
+          13,
+          157
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T00:30:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125009150547812542"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1244167905656225792",
+              "start": 0,
+              "username": "shame_on_GU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125009150547812542",
+        "in_reply_to_user_id": "1244167905656225792",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 9915,
+          "like_count": 2,
+          "quote_count": 13,
+          "reply_count": 24,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125008020375851507",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shame_on_GU すみません\n私が無知で例として不適切でした\n\nフランス人として想像するイメージのまま発言してしまったこと謝罪します\n趣旨として単民族国家に別の人種が入ってきて私は◯◯人です\nと名乗ることに違和感を覚えるということです\n例えば\n黒人が「私は中国人です！」\nと言っていたら違和感ありませんか？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2125212129816973349",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6320,
+          "following_count": 218,
+          "like_count": 25254,
+          "listed_count": 16,
+          "media_count": 1821,
+          "tweet_count": 22253
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-24T11:45:30.000Z",
+        "description": "日本の宝は日本の子供達。古き良き日本を後世へ残したい 政治に興味を持たないと我が国日本の未来はない みんなで日本の未来を考えよう レバナスは2021年からずっと積立してます 侵略しない戦争はすでに始まってます 日本人は気付いてください",
+        "id": "1044191088901148673",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125211626127364547",
+        "name": "🇯🇵レバ型　投資家薬剤師X🇯🇵",
+        "pinned_tweet_id": "1538178490129821696",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992219236064960512/bjtsrb-L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1200,
+          "following_count": 473,
+          "like_count": 50303,
+          "listed_count": 53,
+          "media_count": 94,
+          "tweet_count": 31628
+        },
+        "url": "",
+        "username": "investment_drug",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-29T07:42:22.000Z",
+        "description": "哲学科→新卒1年目　民青同盟\n江戸儒学、北一輝、東アジア陶磁器など\n#差別に投票しない 　#酒税法改正で自家醸造自由化を！　松竹伸幸岩盤支持層\nリプ返し苦手です",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 43,
+                "start": 34,
+                "tag": "差別に投票しない"
+              },
+              {
+                "end": 60,
+                "start": 45,
+                "tag": "酒税法改正で自家醸造自由化を"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sakura-quest.com/manoyama-kanko/",
+                "end": 23,
+                "expanded_url": "http://sakura-quest.com/manoyama-kanko/",
+                "start": 0,
+                "url": "https://t.co/6GXASG3n12"
+              }
+            ]
+          }
+        },
+        "id": "1244167905656225792",
+        "is_identity_verified": false,
+        "location": "ツイッター婚活",
+        "most_recent_tweet_id": "2125195971286143381",
+        "name": "吏隠居士は酔い潰れないで生きる",
+        "pinned_tweet_id": "2078836787766768046",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1244167905656225792/1795438187",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084969887727046658/kx5GQj9o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 443,
+          "following_count": 1534,
+          "like_count": 186150,
+          "listed_count": 6,
+          "media_count": 5298,
+          "tweet_count": 55346
+        },
+        "url": "https://t.co/6GXASG3n12",
+        "username": "shame_on_GU",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

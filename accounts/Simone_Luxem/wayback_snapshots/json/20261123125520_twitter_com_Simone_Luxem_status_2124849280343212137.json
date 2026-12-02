@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "conversation_id": "2124849280343212137",
+    "created_at": "2026-11-23T12:55:20.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T13:55:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124849280343212137"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shigure8964a/s…",
+          "end": 75,
+          "expanded_url": "https://twitter.com/shigure8964a/status/2124750750416806392",
+          "start": 52,
+          "url": "https://t.co/dR9VghTwaK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124849280343212137",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124750750416806392",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "评价为这个畜生玩意没种过一天地，甚至没有去农村生活过…你去拆别人家屋檐下的燕子巢试试，看人打不打你吧… https://t.co/dR9VghTwaK"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2124849280343212137",
+        "created_at": "2026-11-23T12:55:20.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:55:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124849280343212137"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shigure8964a/s…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/shigure8964a/status/2124750750416806392",
+              "start": 52,
+              "url": "https://t.co/dR9VghTwaK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124849280343212137",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124750750416806392",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "评价为这个畜生玩意没种过一天地，甚至没有去农村生活过…你去拆别人家屋檐下的燕子巢试试，看人打不打你吧… https://t.co/dR9VghTwaK"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986828541930119168",
+        "conversation_id": "2124750750416806392",
+        "created_at": "2026-11-23T06:23:49.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:23:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124750750416806392"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/CPUP2024/statu…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/CPUP2024/status/2124497625412157913",
+              "start": 40,
+              "url": "https://t.co/veFF1svl79"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124750750416806392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 923,
+          "like_count": 13,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124497625412157913",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "五谷不分的小资闹麻了，把鸟吃灭绝了闹鼠灾虫灾就老实了，你以为捕鸟网只抓肉鸟啊😂 https://t.co/veFF1svl79"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2124849280343212137",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6322,
+          "following_count": 218,
+          "like_count": 25250,
+          "listed_count": 16,
+          "media_count": 1820,
+          "tweet_count": 22243
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-07T16:10:17.000Z",
+        "description": "📕🌈|INTP-A|自发毛泽东主义|左翼共产主义|反资本主义|反帝国主义|反修正主义|无神论|平权主义|友lgbt\n\n只有承认无产阶级专政，同时也承认巴黎公社原则的人，才是马克思主义者",
+        "id": "1986828541930119168",
+        "is_identity_verified": false,
+        "location": "中华公社",
+        "most_recent_tweet_id": "2124845389220311371",
+        "name": "時雨☭🚩🏴‍☠️🇵🇸🇺🇦🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986828541930119168/1773817315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124126512316104704/0fmPPcex_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2467,
+          "following_count": 781,
+          "like_count": 13560,
+          "listed_count": 16,
+          "media_count": 954,
+          "tweet_count": 13523
+        },
+        "url": "",
+        "username": "shigure8964a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

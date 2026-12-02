@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118018494520262656",
+        "3_2118018494528729088"
+      ]
+    },
+    "author_id": "1429365180618706945",
+    "conversation_id": "2118018501390881191",
+    "created_at": "2026-11-04T16:32:16.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T17:32:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118018501390881191"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/VA612IoWMQ",
+          "end": 78,
+          "expanded_url": "https://x.com/Simone_Luxem/status/2118018501390881191/photo/1",
+          "media_key": "3_2118018494520262656",
+          "start": 55,
+          "url": "https://t.co/VA612IoWMQ"
+        },
+        {
+          "display_url": "pic.x.com/VA612IoWMQ",
+          "end": 78,
+          "expanded_url": "https://x.com/Simone_Luxem/status/2118018501390881191/photo/1",
+          "media_key": "3_2118018494528729088",
+          "start": 55,
+          "url": "https://t.co/VA612IoWMQ"
+        },
+        {
+          "display_url": "x.com/simone_luxem/s…",
+          "end": 102,
+          "expanded_url": "https://twitter.com/simone_luxem/status/2117532852967571823",
+          "start": 79,
+          "url": "https://t.co/K9o3NM3d6L"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118018501390881191",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118018494520262656"
+      },
+      {
+        "media_key": "3_2118018494528729088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117532852967571823",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "然后这是自己在考试前复习的时候一小时的脱发量…\n呜呜如果能分饰两角的话能不能叫西蒙妮替我西蒙娜考试啊呜呜…. https://t.co/VA612IoWMQ https://t.co/K9o3NM3d6L"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118018494520262656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS2mVmWgAAyTu8.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118018494528729088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS2mVoXsAAydmB.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118018494520262656",
+            "3_2118018494528729088"
+          ]
+        },
+        "author_id": "1429365180618706945",
+        "conversation_id": "2118018501390881191",
+        "created_at": "2026-11-04T16:32:16.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:32:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118018501390881191"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VA612IoWMQ",
+              "end": 78,
+              "expanded_url": "https://x.com/Simone_Luxem/status/2118018501390881191/photo/1",
+              "media_key": "3_2118018494520262656",
+              "start": 55,
+              "url": "https://t.co/VA612IoWMQ"
+            },
+            {
+              "display_url": "pic.x.com/VA612IoWMQ",
+              "end": 78,
+              "expanded_url": "https://x.com/Simone_Luxem/status/2118018501390881191/photo/1",
+              "media_key": "3_2118018494528729088",
+              "start": 55,
+              "url": "https://t.co/VA612IoWMQ"
+            },
+            {
+              "display_url": "x.com/simone_luxem/s…",
+              "end": 102,
+              "expanded_url": "https://twitter.com/simone_luxem/status/2117532852967571823",
+              "start": 79,
+              "url": "https://t.co/K9o3NM3d6L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118018501390881191",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118018494520262656"
+          },
+          {
+            "media_key": "3_2118018494528729088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117532852967571823",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "然后这是自己在考试前复习的时候一小时的脱发量…\n呜呜如果能分饰两角的话能不能叫西蒙妮替我西蒙娜考试啊呜呜…. https://t.co/VA612IoWMQ https://t.co/K9o3NM3d6L"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2117532852967571823",
+        "created_at": "2026-11-03T08:22:28.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:22:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117532852967571823"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117532852967571823",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 332,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "发现自己的名字Simone好像比起“西蒙娜”的读音，更多的会被人叫做“西蒙妮”，因为写作“Simona”的名字读作“西蒙娜”…\n唔…说实话自己不在意啦，本来就是一个先决定写法后注意到读音的名字啦…不过这倒是给了自己某种…灵感（？），好像自己可以一个人分饰两角（？）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2118018501390881191",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6330,
+          "following_count": 217,
+          "like_count": 25113,
+          "listed_count": 16,
+          "media_count": 1818,
+          "tweet_count": 22159
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

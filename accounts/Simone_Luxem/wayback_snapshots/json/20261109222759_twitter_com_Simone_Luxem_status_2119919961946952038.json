@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "conversation_id": "2119618710923309521",
+    "created_at": "2026-11-09T22:27:59.000Z",
+    "display_text_range": [
+      17,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T23:27:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119919961946952038"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "141609879",
+          "start": 0,
+          "username": "hatakeno_tomato"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119919961946952038",
+    "in_reply_to_user_id": "141609879",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119618710923309521",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hatakeno_tomato 冷知识，如果法律规定活着是犯罪，那只有死人才能不是罪犯，但这并不能推导出因此人应该去死的结论"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2119618710923309521",
+        "created_at": "2026-11-09T22:27:59.000Z",
+        "display_text_range": [
+          17,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T23:27:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119919961946952038"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "141609879",
+              "start": 0,
+              "username": "hatakeno_tomato"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119919961946952038",
+        "in_reply_to_user_id": "141609879",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119618710923309521",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hatakeno_tomato 冷知识，如果法律规定活着是犯罪，那只有死人才能不是罪犯，但这并不能推导出因此人应该去死的结论"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "141609879",
+        "conversation_id": "2119618710923309521",
+        "created_at": "2026-11-09T02:30:55.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:30:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119618710923309521"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hirohiro5670/s…",
+              "end": 134,
+              "expanded_url": "https://twitter.com/hirohiro5670/status/2119617353906557227",
+              "start": 111,
+              "url": "https://t.co/q72ZwrNEBh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119618710923309521",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "最初の投稿では「トランス女性の性犯罪率は男性の3.5倍、女性の389倍」と主張されていましたよね。\n\nその統計の妥当性を指摘された途端、「男性の性犯罪率が高いことが主旨」と説明されても、最初の数字の問題は解消されません。\n\nそもそも、トランス女性を男性に分類することを最初から前提にしているなら、それは統計から導いた結論ではありません。\n\nそして、仮に男性の性犯罪率が女性より高いとしても、犯罪を犯していない男性が犯罪者でないのと同様に、犯罪を犯していないトランス女性も犯罪者ではありません。\n\n集団の犯罪率を理由に、個人を危険視したり、権利を制限したりすることこそ、歴史的に繰り返されてきた差別の論法ではないでしょうか。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2951,
+          "like_count": 145,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119617353906557227",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最初の投稿では「トランス女性の性犯罪率は男性の3.5倍、女性の389倍」と主張されていましたよね。\n\nその統計の妥当性を指摘された途端、「男性の性犯罪率が高いことが主旨」と説明されても、最初の数字の問題は解消されません。 https://t.co/q72ZwrNEBh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2119919961946952038",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6329,
+          "following_count": 217,
+          "like_count": 25161,
+          "listed_count": 16,
+          "media_count": 1819,
+          "tweet_count": 22189
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-08T14:42:47.000Z",
+        "description": "ライター／トランスジェンダー活動家・TRANSGENDR JAPAN共同代表。 ビデオ編集業・写真屋のカメラマン・ＳＥ等職業を経て、ニューハーフヘルス嬢へと転身。 娼婦を生業とし、ついにＡＶ女優としてもデビューも果たした。 現在はライターとして、攻略本などを書いております(^^ゞ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tokyo-sex.com/transgendercaf…",
+                "end": 23,
+                "expanded_url": "http://www.tokyo-sex.com/transgendercafe/",
+                "start": 0,
+                "url": "https://t.co/bmPTu5Jvgn"
+              }
+            ]
+          }
+        },
+        "id": "141609879",
+        "is_identity_verified": false,
+        "location": "神奈川県座間市",
+        "most_recent_tweet_id": "2119853480127111186",
+        "name": "畑野とまと🏳️‍⚧️TGJP🍅",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/141609879/1414040766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044639422814339072/rIsoTqpI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6974,
+          "following_count": 2449,
+          "like_count": 28439,
+          "listed_count": 158,
+          "media_count": 4939,
+          "tweet_count": 59347
+        },
+        "url": "https://t.co/bmPTu5Jvgn",
+        "username": "hatakeno_tomato",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

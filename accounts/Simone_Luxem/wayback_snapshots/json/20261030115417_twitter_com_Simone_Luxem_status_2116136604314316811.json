@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "conversation_id": "2116136604314316811",
+    "created_at": "2026-10-30T11:54:17.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T12:54:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116136604314316811"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/in_chongs/stat…",
+          "end": 42,
+          "expanded_url": "https://twitter.com/in_chongs/status/2116105328097931673",
+          "start": 19,
+          "url": "https://t.co/z6uKO1fr1F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116136604314316811",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116105328097931673",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这是儿童虐待…没有人能意识到吗..？ https://t.co/z6uKO1fr1F"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116093076523618304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV3fcQnakAAeGkW.jpg",
+        "width": 918
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2116136604314316811",
+        "created_at": "2026-10-30T11:54:17.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T12:54:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116136604314316811"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/in_chongs/stat…",
+              "end": 42,
+              "expanded_url": "https://twitter.com/in_chongs/status/2116105328097931673",
+              "start": 19,
+              "url": "https://t.co/z6uKO1fr1F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116136604314316811",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116105328097931673",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这是儿童虐待…没有人能意识到吗..？ https://t.co/z6uKO1fr1F"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116093076523618304"
+          ]
+        },
+        "author_id": "1442737601610326030",
+        "conversation_id": "2116105328097931673",
+        "created_at": "2026-10-30T09:50:00.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T10:50:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116105328097931673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9aocWjz8Lh",
+              "end": 41,
+              "expanded_url": "https://x.com/in_chongs/status/2116105328097931673/photo/1",
+              "media_key": "3_2116093076523618304",
+              "start": 18,
+              "url": "https://t.co/9aocWjz8Lh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116105328097931673",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116093076523618304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4709,
+          "like_count": 16,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怎么跟三岁半的女儿解释爸爸在杀鱼？ https://t.co/9aocWjz8Lh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2116136604314316811",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6333,
+          "following_count": 218,
+          "like_count": 25109,
+          "listed_count": 16,
+          "media_count": 1816,
+          "tweet_count": 22148
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-28T06:27:11.000Z",
+        "description": "只想撸撸毛顺便多搞点钱✌️",
+        "id": "1442737601610326030",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116136280040046720",
+        "name": "吉吉国王✨BNB✨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442737601610326030/1792029791",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980998010633965568/-vVND-Pr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5634,
+          "following_count": 3446,
+          "like_count": 42024,
+          "listed_count": 18,
+          "media_count": 922,
+          "tweet_count": 33255
+        },
+        "url": "",
+        "username": "in_chongs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

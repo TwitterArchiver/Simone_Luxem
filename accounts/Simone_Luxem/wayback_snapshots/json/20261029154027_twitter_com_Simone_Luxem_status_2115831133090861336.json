@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "conversation_id": "2115755824547328166",
+    "created_at": "2026-10-29T15:40:27.000Z",
+    "display_text_range": [
+      25,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T16:40:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115831133090861336"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1487336894522265601",
+          "start": 0,
+          "username": "HDHZMcD"
+        },
+        {
+          "end": 24,
+          "id": "1473159080143376385",
+          "start": 9,
+          "username": "Jacque1ineWong"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115831133090861336",
+    "in_reply_to_user_id": "1487336894522265601",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115826375307190489",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@HDHZMcD @Jacque1ineWong 这有什么稀奇的..？跨女还有英国娼年那种样子的货色呢，还有瑞士某人第五个账号那种样子的货色呢…鸟大了什么林子能没有"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2115755824547328166",
+        "created_at": "2026-10-29T15:40:27.000Z",
+        "display_text_range": [
+          25,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T16:40:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115831133090861336"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1487336894522265601",
+              "start": 0,
+              "username": "HDHZMcD"
+            },
+            {
+              "end": 24,
+              "id": "1473159080143376385",
+              "start": 9,
+              "username": "Jacque1ineWong"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115831133090861336",
+        "in_reply_to_user_id": "1487336894522265601",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115826375307190489",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@HDHZMcD @Jacque1ineWong 这有什么稀奇的..？跨女还有英国娼年那种样子的货色呢，还有瑞士某人第五个账号那种样子的货色呢…鸟大了什么林子能没有"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1487336894522265601",
+        "conversation_id": "2115755824547328166",
+        "created_at": "2026-10-29T15:21:32.000Z",
+        "display_text_range": [
+          30,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T16:21:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115826375307190489"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1429365180618706945",
+              "start": 0,
+              "username": "Simone_Luxem"
+            },
+            {
+              "end": 29,
+              "id": "1473159080143376385",
+              "start": 14,
+              "username": "Jacque1ineWong"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115826375307190489",
+        "in_reply_to_user_id": "1429365180618706945",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115825265121386752",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Simone_Luxem @Jacque1ineWong 而且存在一些你们跨女也这样认为，这才是重点😇"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2115831133090861336",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6331,
+          "following_count": 218,
+          "like_count": 25107,
+          "listed_count": 16,
+          "media_count": 1816,
+          "tweet_count": 22145
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-29T08:09:04.000Z",
+        "description": "Cis/Asexual \nBeijing/Chicago/Berlin",
+        "id": "1487336894522265601",
+        "is_identity_verified": false,
+        "location": "Berlin, Germany",
+        "most_recent_tweet_id": "2115826375307190489",
+        "name": "板烧",
+        "pinned_tweet_id": "1811642636777783792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1487336894522265601/1643443989",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1487337829470699520/KCbKhMxM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1682,
+          "following_count": 7245,
+          "like_count": 104410,
+          "listed_count": 1,
+          "media_count": 55,
+          "tweet_count": 8154
+        },
+        "url": "",
+        "username": "HDHZMcD",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-21T05:11:17.000Z",
+        "description": "👩‍❤️‍💋‍👨🏳️‍⚧️One day I’ll be free.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jacquelinewong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jacquelinewong1",
+                "start": 0,
+                "url": "https://t.co/ESv5sD9lUq"
+              }
+            ]
+          }
+        },
+        "id": "1473159080143376385",
+        "is_identity_verified": false,
+        "location": "Macau",
+        "most_recent_tweet_id": "2115819704506101927",
+        "name": "茉莉奶绿黄奕缘",
+        "pinned_tweet_id": "1981532932574761001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1473159080143376385/1774073789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035239048470732800/28ncdCFx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4468,
+          "following_count": 603,
+          "like_count": 46892,
+          "listed_count": 13,
+          "media_count": 746,
+          "tweet_count": 14834
+        },
+        "url": "https://t.co/ESv5sD9lUq",
+        "username": "Jacque1ineWong",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

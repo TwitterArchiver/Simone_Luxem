@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "conversation_id": "2118672508618407960",
+    "created_at": "2026-11-06T11:51:03.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T12:51:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118672508618407960"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/arashiqianye/s…",
+          "end": 78,
+          "expanded_url": "https://twitter.com/arashiqianye/status/2118660683772600516",
+          "start": 55,
+          "url": "https://t.co/MbJOXch7UC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118672508618407960",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118660683772600516",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "啊..会有店员主动邀请路人来试衣服吗…瞳孔地震..\n或许也因为自己肉眼可见不是客户吧，毕竟从来不自己买衣服… https://t.co/MbJOXch7UC"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2118672508618407960",
+        "created_at": "2026-11-06T11:51:03.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:51:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118672508618407960"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/arashiqianye/s…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/arashiqianye/status/2118660683772600516",
+              "start": 55,
+              "url": "https://t.co/MbJOXch7UC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118672508618407960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118660683772600516",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "啊..会有店员主动邀请路人来试衣服吗…瞳孔地震..\n或许也因为自己肉眼可见不是客户吧，毕竟从来不自己买衣服… https://t.co/MbJOXch7UC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1385239266985271299",
+        "conversation_id": "2118660683772600516",
+        "created_at": "2026-11-06T11:04:04.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:04:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118660683772600516"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2118625615247020081",
+              "start": 51,
+              "url": "https://t.co/1P6hNtaPSt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118660683772600516",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 350,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118625615247020081",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也不敢，除非店员邀请我，我目前只在优衣库被邀请试过女装，但是确实穿着也很好看，真得感谢一下人家店员 https://t.co/1P6hNtaPSt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2118672508618407960",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6325,
+          "following_count": 217,
+          "like_count": 25128,
+          "listed_count": 16,
+          "media_count": 1819,
+          "tweet_count": 22170
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-22T14:29:20.000Z",
+        "description": "现役QR/副业学园偶像/ISTJ\n\n年年有今日，岁岁有今朝",
+        "id": "1385239266985271299",
+        "is_identity_verified": false,
+        "location": "Chiyoda-ku, Tokyo",
+        "most_recent_tweet_id": "2118660683772600516",
+        "name": "王溪茗",
+        "pinned_tweet_id": "1911970264969331000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1385239266985271299/1745338339",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117184882682351616/ePz01Wyk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8526,
+          "following_count": 1277,
+          "like_count": 35240,
+          "listed_count": 22,
+          "media_count": 526,
+          "tweet_count": 8524
+        },
+        "url": "",
+        "username": "ARASHIqianye",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

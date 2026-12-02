@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "conversation_id": "2107860677427925167",
+    "created_at": "2026-10-07T15:48:42.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T16:48:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107860677427925167"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/simone_luxem/s…",
+          "end": 159,
+          "expanded_url": "https://twitter.com/simone_luxem/status/2107427744325775718",
+          "start": 136,
+          "url": "https://t.co/f5o0xaMi9W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107860677427925167",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107427744325775718",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "如果对方是真的对性少数友好的，那么我也并不会让对方遭受损失，我也乐意自己的劳动力贡献给对方；如果对方是把性少数当花瓶的，那我肯定没法满足对方的需求，但我觉得活该对方遭受这个损失；如果对方是明显恐跨的，那原本就无论怎样自己都不想为对方工作的\n因此自己觉得这是博弈中的最优解 https://t.co/f5o0xaMi9W"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2107860677427925167",
+        "created_at": "2026-10-07T15:48:42.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:48:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107860677427925167"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/simone_luxem/s…",
+              "end": 159,
+              "expanded_url": "https://twitter.com/simone_luxem/status/2107427744325775718",
+              "start": 136,
+              "url": "https://t.co/f5o0xaMi9W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107860677427925167",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107427744325775718",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果对方是真的对性少数友好的，那么我也并不会让对方遭受损失，我也乐意自己的劳动力贡献给对方；如果对方是把性少数当花瓶的，那我肯定没法满足对方的需求，但我觉得活该对方遭受这个损失；如果对方是明显恐跨的，那原本就无论怎样自己都不想为对方工作的\n因此自己觉得这是博弈中的最优解 https://t.co/f5o0xaMi9W"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2107427744325775718",
+        "created_at": "2026-10-06T11:08:23.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:08:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107427744325775718"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/arezyalpha/sta…",
+              "end": 111,
+              "expanded_url": "https://twitter.com/arezyalpha/status/2107052700395274397",
+              "start": 88,
+              "url": "https://t.co/kZaPN5Fsen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107427744325775718",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 923,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107052700395274397",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "诶那我就不一样了，我是术后改证了写female，然后“do you identify as transgender”里仍然写yes的\n至于对方怎么理解，那是对方的事，关我鸟事 https://t.co/kZaPN5Fsen"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2107860677427925167",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6336,
+          "following_count": 219,
+          "like_count": 25135,
+          "listed_count": 17,
+          "media_count": 1812,
+          "tweet_count": 22099
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

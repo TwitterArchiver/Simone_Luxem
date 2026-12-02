@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "conversation_id": "2107052700395274397",
+    "created_at": "2026-10-06T11:02:37.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T12:02:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107426296078745776"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1239849755938865153",
+          "start": 0,
+          "username": "ArezyAlpha"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107426296078745776",
+    "in_reply_to_user_id": "1239849755938865153",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107052700395274397",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ArezyAlpha 那，只好祝你求仁得仁咯"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "conversation_id": "2107052700395274397",
+        "created_at": "2026-10-06T11:02:37.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:02:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107426296078745776"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1239849755938865153",
+              "start": 0,
+              "username": "ArezyAlpha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107426296078745776",
+        "in_reply_to_user_id": "1239849755938865153",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107052700395274397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ArezyAlpha 那，只好祝你求仁得仁咯"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1239849755938865153",
+        "conversation_id": "2107052700395274397",
+        "created_at": "2026-10-05T10:18:05.000Z",
+        "display_text_range": [
+          0,
+          184
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T11:18:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107052700395274397"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/will_selecta/s…",
+              "end": 208,
+              "expanded_url": "https://twitter.com/will_selecta/status/2105385570365292569",
+              "start": 185,
+              "url": "https://t.co/wg0ncDTwjQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107052700395274397",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "最近填PhD申请看到这个都要应激了。我讨厌DEI，讨厌被当成给特权阶级转移政治注意力的靶子，所以最后只能按照指派男填写然后在\"Do you 'identify' as transgender?\"写个prefer not to say…… \"identify\"这个恶心的词就很passive aggressive。好像所有的trans都是larper一样。真是恶心透了。\n\n就业歧视真是个老生常谈的话题了。明明是经济分配方式的问题却总要被包装成“你不够努力”。我个人认为在解决根本问题之前这种鼓吹结果平等（其实并不平等）的行为统统都是转移矛盾。\n\n最近好像太负能量了。能发生点什么好事就好了……"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 7322,
+          "like_count": 122,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105385570365292569",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最近填PhD申请看到这个都要应激了。我讨厌DEI，讨厌被当成给特权阶级转移政治注意力的靶子，所以最后只能按照指派男填写然后在\"Do you 'identify' as transgender?\"写个prefer not to say…… \"identify\"这个恶心的词就很passive aggressive。好像所有的trans都是larper一样。真是恶心透了。 https://t.co/wg0ncDTwjQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2107426296078745776",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6337,
+          "following_count": 219,
+          "like_count": 25131,
+          "listed_count": 17,
+          "media_count": 1812,
+          "tweet_count": 22094
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-17T09:44:10.000Z",
+        "description": "She/Her 🍥▪︎☆ Don't know how to find a PhD ☆▪︎中文/English/日本語 \n♡Ask Anything!  https://t.co/aE8LWPbd7x ♡",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arezyalpha",
+                "end": 100,
+                "expanded_url": "https://ngl.link/arezyalpha",
+                "start": 77,
+                "url": "https://t.co/aE8LWPbd7x"
+              }
+            ]
+          }
+        },
+        "id": "1239849755938865153",
+        "is_identity_verified": false,
+        "location": "England",
+        "most_recent_tweet_id": "2107344169962250589",
+        "name": "Arezy-02",
+        "pinned_tweet_id": "2106135726228418978",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1239849755938865153/1788818167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097081502873919488/yd474r_C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 410,
+          "following_count": 153,
+          "like_count": 2823,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 359
+        },
+        "url": "",
+        "username": "ArezyAlpha",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

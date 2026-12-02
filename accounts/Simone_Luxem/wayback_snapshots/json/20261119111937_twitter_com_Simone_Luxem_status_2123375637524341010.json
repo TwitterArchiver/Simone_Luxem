@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1429365180618706945",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2123375637524341010",
+    "created_at": "2026-11-19T11:19:37.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T12:19:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123375637524341010"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/snowfairyserin…",
+          "end": 154,
+          "expanded_url": "https://twitter.com/snowfairyserina/status/2123292707187515599",
+          "start": 131,
+          "url": "https://t.co/MG95pgiSGy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123375637524341010",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123292707187515599",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "先做个简单的自我介绍吧。我是胡锦涛，是被习近平架走的善良人格。因为最近几天他接连被乳，非常难过，抑郁症不受控制地发作了，把国民都记在小本本上，精神状态真的很糟。作为一直被关在秦城的善良人格的我，在此情景下联合张又侠又重新掌控了这具身体。现在我宣布朝鲜并入中国（ https://t.co/MG95pgiSGy"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1429365180618706945",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2123375637524341010",
+        "created_at": "2026-11-19T11:19:37.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T12:19:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123375637524341010"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/snowfairyserin…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/snowfairyserina/status/2123292707187515599",
+              "start": 131,
+              "url": "https://t.co/MG95pgiSGy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123375637524341010",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123292707187515599",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "先做个简单的自我介绍吧。我是胡锦涛，是被习近平架走的善良人格。因为最近几天他接连被乳，非常难过，抑郁症不受控制地发作了，把国民都记在小本本上，精神状态真的很糟。作为一直被关在秦城的善良人格的我，在此情景下联合张又侠又重新掌控了这具身体。现在我宣布朝鲜并入中国（ https://t.co/MG95pgiSGy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1869440990970556416",
+        "conversation_id": "2123292707187515599",
+        "created_at": "2026-11-19T05:50:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:50:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123292707187515599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SaintAlies/sta…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/SaintAlies/status/2123245795591999991",
+              "start": 141,
+              "url": "https://t.co/mo65uDArXp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123292707187515599",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 800,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123245795591999991",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "先做个简单的自我介绍吧。我是张成泽，是被金正恩炮决的善良人格。因为最近几天他接连遭受国际社会制裁，非常难过，抑郁症不受控制地发作了，把国民都关在朝鲜封闭起来，精神状态真的很糟。作为一直被高射炮对着的善良人格的我，在此情景下联合金正男又重新掌控了这具身体。现在我宣布朝鲜并入大韩民国 https://t.co/mo65uDArXp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-08-22T08:49:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "Saint-Malo-des-Trois-Fontaines, Brittany, France",
+              "geo": {
+                "coordinates": [
+                  -2.47276,
+                  48.01391
+                ],
+                "type": "Point"
+              },
+              "locality": "Saint-Malo-des-Trois-Fontaines",
+              "region": "Brittany",
+              "sub_region": "Département du Morbihan"
+            }
+          ]
+        },
+        "description": "MTF；pansexual；兔咕喵/bupiat；腐烂的僵尸新娘；ASD/ADHD;open relationship;似乎过期了;祝我们死得其所；自家雪兔@artefaritaUsagi亲生妹妹@calsys456",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 78,
+                "username": "artefaritaUsagi"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1429365180618706945",
+        "is_identity_verified": false,
+        "location": "Sol-3",
+        "most_recent_tweet_id": "2123375637524341010",
+        "name": "北雁冬翼（simone luxem）🏳️‍⚧️🏳️‍🌈🔬",
+        "pinned_tweet_id": "2089346480448676238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429365180618706945/1692470137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010738957181665280/hHkVH3mR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6329,
+          "following_count": 218,
+          "like_count": 25227,
+          "listed_count": 16,
+          "media_count": 1820,
+          "tweet_count": 22230
+        },
+        "url": "",
+        "username": "Simone_Luxem",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-18T17:54:48.000Z",
+        "description": "入门数字游民||星空礼品店作者//隐居在雪山脚下//明信片小店和免费小说欢迎光顾和赞赏//注意：绝不迎合流量密码。小说全文免费。真心喜欢再赞赏，电子明信片收到再付钱，谢谢你。祝你永远开心。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sites.google.com/view/snowfairy…",
+                "end": 23,
+                "expanded_url": "https://sites.google.com/view/snowfairygiftshop1026/",
+                "start": 0,
+                "url": "https://t.co/0pMrgaWnai"
+              }
+            ]
+          }
+        },
+        "id": "1869440990970556416",
+        "is_identity_verified": false,
+        "location": "snowfairyserina.homes / 云岛灯台",
+        "most_recent_tweet_id": "2123362833513537613",
+        "name": "✨🌈摇光星辰⭐深空金芒🏳️‍⚧️✨",
+        "pinned_tweet_id": "2123362833513537613",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1869440990970556416/1789746510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095232250095050752/vURsE0nl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1299,
+          "following_count": 1306,
+          "like_count": 5111,
+          "listed_count": 5,
+          "media_count": 970,
+          "tweet_count": 7536
+        },
+        "url": "https://t.co/0pMrgaWnai",
+        "username": "SnowfairySerina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
